@@ -113,6 +113,9 @@ term:        6th Semester
 
 *Nothing I cannot do better.*
 
+<img width="320" height="240" alt="Working Chis Sweet Home GIF" src="https://github.com/user-attachments/assets/e3314c76-afb7-4cb6-9df6-911d8e160cf6" />
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
