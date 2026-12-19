@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Samihan%20Deshmukh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Chip%20Design%20%7C%20ASIC%20%2F%20VLSI%20%7C%20FPGA%20%2B%20Deep%20Learning&descAlignY=58&descSize=18" width="100%"/>
@@ -9,6 +10,7 @@
 </div>
 
 <br>
+<img width="640" height="360" alt="68747470733a2f2f73686f727475726c2e61742f6f64667a43" src="https://github.com/user-attachments/assets/1f8d567a-5abf-4c46-8474-537d677f7578" />
 
 ## `whoami`
 
