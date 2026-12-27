@@ -68,7 +68,7 @@
 exploring:   Neural nets applied to chip design optimization (synthesis, STA, CDC)
 building:    RTL-to-GDSII flows, analog/digital IC design experiments
 competing:   Chip design & semiconductor competitions for hands-on tapeout experience
-studying:    Digital VLSI, computer architecture, hardware/software co-design
+studying:    Digital VLSI , Analog VLSI , computer architecture, hardware/software co-design , CUDA kernels and Inference
 term:        6th Semester
 ```
 
