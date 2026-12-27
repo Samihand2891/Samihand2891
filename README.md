@@ -74,16 +74,20 @@ term:        6th Semester
 
 <br>
 
-## Projects
+## Projects(ongoing) 
 
-<!-- Adding these myself -->
+```yaml
+ASTROEDA : Custom EDA toolchain from verilog parsing to gdsii extraction with orchestration inspired by Librelane flow and based on sky130 nm pdk
+ASIC Protocol Emulator : A general-purpose, firmware-reprogrammable protocol emulator on a Tiny Tapeout 8×4 tile (IHP 130 nm CMOS5L, ~1.0 mm², 24 I/O pins), clocked at up to 60 MHz (~66 MHz pad-limited max), initially targeting UART, SPI (Modes 0–3), and I²C (100/400 kHz) via a custom toolchain rather than hardcoded protocol blocks.
+Yet to be public : Custom LLM inference engine to run on consumer hardware
+```
 
 <br>
 
 ## Featured Repositories
-
-<!-- Adding these myself -->
-
+```yaml
+YANAmyV2: A Reservoir Computing Accelerator (An experimental SystemVerilog accelerator built on open-source YANA)
+```
 <br>
 
 ## GitHub Stats
